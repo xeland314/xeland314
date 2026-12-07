@@ -1,13 +1,16 @@
 <div align="center">
 
-![Christopher Villamarín, Backend Developer Banner](https://xeland314.github.io/api/github-hero.svg)
+![Christopher Villamarín, Automation & Applied AI Developer](https://xeland314.github.io/api/github-hero.svg)
+
+**Automation & Applied AI Developer** · Python · Go · Linux · Quito, Ecuador<br/>
+English C1 ([EF SET](https://cert.efset.org/Y3rZtp?cid=em100a)) · Open to remote work and freelance projects
 
 </div>
 
 ## What I do
 
 * **Automation & operations:** backups, disk/service monitoring, alerts, repeatable deployments.
-* **Document processing & OCR:** scanning, validation and text extraction (Tesseract, RapidOCR, Pix2Text).
+* **Document processing & applied AI:** OCR pipelines with local models (Tesseract, RapidOCR, Pix2Text), human review, and measured speed/quality trade-offs; LLMs only where they pay off.
 * **Scraping & data extraction:** portal automation, downloads and data normalization.
 * **APIs & services:** Go/Python backends with auth, queues and encrypted storage.
 * **Desktop & pixel-art tools:** desktop apps, themes and visual utilities.
