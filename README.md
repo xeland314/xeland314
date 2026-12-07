@@ -4,69 +4,55 @@
 
 </div>
 
-## Skills
+## What I do
 
-### What I actually do
-* **Automation & operations:** consistent backups, disk/service monitoring, alerts, repeatable deployments.
-* **Document processing & OCR:** scanning, validation, text extraction (Tesseract/RapidOCR/Pix2Text) and solution generation.
-* **Scraping & data extraction:** portal automation, data download and normalization.
-* **APIs & services:** backend design and implementation (Go/Python) with auth, queues and encrypted storage.
+* **Automation & operations:** backups, disk/service monitoring, alerts, repeatable deployments.
+* **Document processing & OCR:** scanning, validation and text extraction (Tesseract, RapidOCR, Pix2Text).
+* **Scraping & data extraction:** portal automation, downloads and data normalization.
+* **APIs & services:** Go/Python backends with auth, queues and encrypted storage.
 * **Desktop & pixel-art tools:** desktop apps, themes and visual utilities.
-* **Analytics & reporting:** dashboards, metrics and export (Excel/PDF).
+* **Analytics & reporting:** dashboards, metrics and Excel/PDF exports.
 
----
+## Stack
+
+| Area | Tools |
+|---|---|
+| Languages | <img src="https://skillicons.dev/icons?i=py,go,ts,js,php,c,rust,zig,dart,java&theme=light" height="36" alt="Python, Go, TypeScript, JavaScript, PHP, C, Rust, Zig, Dart, Java"/> |
+| Data | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=light" height="36" alt="PostgreSQL, MySQL, SQLite, Redis"/> |
+| Deploy | <img src="https://skillicons.dev/icons?i=linux,debian,docker,nginx,githubactions,cloudflare,vercel,firebase&theme=light" height="36" alt="Linux, Debian, Docker, Nginx, GitHub Actions, Cloudflare, Vercel, Firebase"/> |
+| Tools | <img src="https://skillicons.dev/icons?i=bash,powershell,git&theme=light" height="36" alt="Bash, PowerShell, Git"/> |
 
 ## Featured
 
-| Project | What it is | Links |
+| Project | What it is | Stack |
 |---|---|---|
-| **pixel-desk** ![tech](https://skillicons.dev/icons?i=go,threejs,linux&theme=light) | My Linux desktop as a 2.5D pixel-art room (Go + WebKitGTK + three.js, no Electron). Each object opens an app; five rooms: kanban board, system monitor, calendar and a server rack. | [Repo](https://github.com/xeland314/pixel-desk) · [Page](https://xeland314.github.io/en/projects/pixel-desk/) |
-| **inventario** ![tech](https://skillicons.dev/icons?i=go,astro,react&theme=light) | Modular multi-site inventory system: Go backend with encrypted storage, SQLite/PostgreSQL, mobile-first Astro + React frontend with QR scanning. | [Repo](https://github.com/xeland314/inventario) · [Page](https://xeland314.github.io/en/projects/inventario/) |
-| **WindowsDiagnosis** ![tech](https://skillicons.dev/icons?i=powershell,windows&theme=light) | Six dependency-free PowerShell scripts that produce portable HTML reports: tech support, persistence hunting, LOPDP (Ecuador) audits and Office repair. | [Repo](https://github.com/xeland314/WindowsDiagnosis) · [Page](https://xeland314.github.io/en/projects/windows-diagnosis/) |
-| **slides.c** ![tech](https://skillicons.dev/icons?i=c,linux&theme=light) | Minimalist Markdown slide presenter in C (X11, Cairo, Pango) with color themes and image export. | [Repo](https://github.com/xeland314/slides.c) · [Page](https://xeland314.github.io/es/projects/slides-c/) |
+| [**pixel-desk**](https://github.com/xeland314/pixel-desk) · [page](https://xeland314.github.io/en/projects/pixel-desk/) | My Linux desktop as a 2.5D pixel-art room: kanban, monitor, calendar, server rack. | <img src="https://skillicons.dev/icons?i=go,js,linux&theme=light" height="28" alt="Go, JavaScript, Linux"/> |
+| [**inventario**](https://github.com/xeland314/inventario) · [page](https://xeland314.github.io/en/projects/inventario/) | Multi-site inventory with encrypted storage and QR scanning. | <img src="https://skillicons.dev/icons?i=go,ts,sqlite,postgres&theme=light" height="28" alt="Go, TypeScript, SQLite, PostgreSQL"/> |
+| [**WindowsDiagnosis**](https://github.com/xeland314/WindowsDiagnosis) · [page](https://xeland314.github.io/en/projects/windows-diagnosis/) | PowerShell scripts for support, persistence hunting and LOPDP audits, with HTML reports. | <img src="https://skillicons.dev/icons?i=powershell,windows&theme=light" height="28" alt="PowerShell, Windows"/> |
+| [**slides.c**](https://github.com/xeland314/slides.c) · [page](https://xeland314.github.io/es/projects/slides-c/) | Markdown slide presenter in C with themes and image export. | <img src="https://skillicons.dev/icons?i=c,linux&theme=light" height="28" alt="C, Linux"/> |
 
 ## More projects
 
-| Project | Description | Tech |
+| Project | What it is | Stack |
 |---|---|---|
-| [cover-creator-cli](https://github.com/xeland314/cover-creator-cli) | CLI to render covers and carousels (React + Puppeteer). | ![tech](https://skillicons.dev/icons?i=react,nodejs&theme=light) |
-| [social-media](https://github.com/xeland314/social-media) | One video and one carousel a day, with shared code and styles. | ![tech](https://skillicons.dev/icons?i=js,python&theme=light) |
-| [escaner_codigo_barras](https://github.com/xeland314/escaner_codigo_barras) | Real-time FastAPI app (managed with uv) to test and integrate a USB barcode scanner. | ![tech](https://skillicons.dev/icons?i=python,fastapi&theme=light) |
-| [Catsplash](https://github.com/xeland314/catsplash) | Captive portal in Go with iptables and SQLite. | ![tech](https://skillicons.dev/icons?i=go,sqlite&theme=light) |
-| [Geocoding API](https://github.com/xeland314/geocoding_api) | Multi-provider reverse geocoding with Redis + SQLite cache. | ![tech](https://skillicons.dev/icons?i=python,redis,sqlite&theme=light) |
-| [URL Shortener](https://github.com/xeland314/urlshortener) | URL shortener with passwords and Celery/Redis. | ![tech](https://skillicons.dev/icons?i=python,redis&theme=light) |
-| [Autocompleter - Ecuador](https://github.com/xeland314/autocompleter) | Location search with Nominatim and RL. | ![tech](https://skillicons.dev/icons?i=python&theme=light) |
-| [Chat Analyzer](https://xeland314.github.io/chat_analyzer_ui/) | WhatsApp chat parser in Flutter + Rust. | ![tech](https://skillicons.dev/icons?i=flutter,rust&theme=light) |
-| [Simplex Solver](https://github.com/xeland314/simplex) | Linear programming tool with DSL and PySide6. | ![tech](https://skillicons.dev/icons?i=python,qt&theme=light) |
-| [StatLens](https://github.com/xeland314/statlens) | Probability distributions explorer (PyQt5). | ![tech](https://skillicons.dev/icons?i=python,qt&theme=light) |
-| [Code to Video](https://xeland314.github.io/code-to-video/) | Animated code-typing videos, in the browser. | ![tech](https://skillicons.dev/icons?i=ts,react&theme=light) |
-| [Code to Image](https://xeland314.github.io/code-to-img/) | Turn code snippets into shareable images. | ![tech](https://skillicons.dev/icons?i=ts,react&theme=light) |
+| [**Catsplash**](https://github.com/xeland314/catsplash) | Captive portal with iptables. | <img src="https://skillicons.dev/icons?i=go,sqlite,linux&theme=light" height="28" alt="Go, SQLite, Linux"/> |
+| [**Geocoding API**](https://github.com/xeland314/geocoding_api) | Multi-provider reverse geocoding with caching. | <img src="https://skillicons.dev/icons?i=py,redis,sqlite&theme=light" height="28" alt="Python, Redis, SQLite"/> |
+| [**URL Shortener**](https://github.com/xeland314/urlshortener) | Shortener with passwords and background jobs. | <img src="https://skillicons.dev/icons?i=py,redis&theme=light" height="28" alt="Python, Redis"/> |
+| [**Barcode scanner**](https://github.com/xeland314/escaner_codigo_barras) | Real-time USB barcode scanner testbed. | <img src="https://skillicons.dev/icons?i=py&theme=light" height="28" alt="Python"/> |
+| [**cover-creator-cli**](https://github.com/xeland314/cover-creator-cli) | Renders covers and carousels from React. | <img src="https://skillicons.dev/icons?i=js&theme=light" height="28" alt="JavaScript"/> |
+| [**Chat Analyzer**](https://xeland314.github.io/chat_analyzer_ui/) | WhatsApp chat statistics. | <img src="https://skillicons.dev/icons?i=dart,rust&theme=light" height="28" alt="Dart, Rust"/> |
+| [**Simplex Solver**](https://github.com/xeland314/simplex) | Linear programming with its own DSL. | <img src="https://skillicons.dev/icons?i=py&theme=light" height="28" alt="Python"/> |
+| [**zigfetch**](https://github.com/xeland314/zigfetch) | System info fetch for the terminal and WASM. | <img src="https://skillicons.dev/icons?i=zig&theme=light" height="28" alt="Zig"/> |
 
-## Recent writing
-
-* [Anatomy of a DMARC record](https://xeland314.github.io/en/posts/dmarc-record-anatomy/): what each tag of a DMARC record does, field by field.
-* More posts at [xeland314.github.io](https://xeland314.github.io/).
-
----
+More in the [portfolio](https://xeland314.github.io/en/projects/) · Latest post: [Anatomy of a DMARC record](https://xeland314.github.io/en/posts/dmarc-record-anatomy/)
 
 <div align="center">
 
-### Visual Stack & Statistics
-  
-<div>
-  <img src="https://skillicons.dev/icons?i=py,fastapi,django,go,bash,html,css,js,ts,astro,sqlite,postgres,linux,docker&perline=7&theme=light" alt="Tech Stack" width="400" height="100"/>
-</div>
-
-<br/>
-
 [![languages](https://github-stats-extended.vercel.app/api/top-langs/?username=xeland314&theme=city_lights&size_weight=0.9&count_weight=0.1&include_all_commits=true&exclude_repo=github-readme-stats,to-do-list-simple,servichef_site,paquete_en_mano,algolia-example,geo-spot-locator,photoverse,gym-companion,gym-example,reqs_app_lib,professionalcontract&layout=compact&langs_count=10&hide=jupyter%20notebook,html,css#gh-dark-mode-only)](https://github-stats-extended.vercel.app/api/top-langs/?username=xeland314&theme=city_lights&size_weight=0.9&count_weight=0.1&include_all_commits=true&exclude_repo=github-readme-stats,to-do-list-simple,servichef_site,paquete_en_mano,algolia-example,geo-spot-locator,photoverse,gym-companion,gym-example,reqs_app_lib,professionalcontract&layout=compact&langs_count=10&hide=jupyter%20notebook,html,css#gh-dark-mode-only)
-
 [![languages](https://github-stats-extended.vercel.app/api/top-langs/?username=xeland314&theme=default&size_weight=0.9&count_weight=0.1&include_all_commits=true&exclude_repo=github-readme-stats,to-do-list-simple,servichef_site,paquete_en_mano,algolia-example,geo-spot-locator,photoverse,gym-companion,gym-example,reqs_app_lib,professionalcontract&layout=compact&langs_count=10&hide=jupyter%20notebook,html,css#gh-light-mode-only)](https://github-stats-extended.vercel.app/api/top-langs/?username=xeland314&theme=default&size_weight=0.9&count_weight=0.1&include_all_commits=true&exclude_repo=github-readme-stats,to-do-list-simple,servichef_site,paquete_en_mano,algolia-example,geo-spot-locator,photoverse,gym-companion,gym-example,reqs_app_lib,professionalcontract&layout=compact&langs_count=10&hide=jupyter%20notebook,html,css#gh-light-mode-only)
 
 </div>
 
 ---
 
-* **Email:** christopher.villamarin@protonmail.com  
-* **Portfolio:** [xeland314.github.io](https://xeland314.github.io)  
-* **LinkedIn:** [linkedin.com/in/christopher-villamarin](https://linkedin.com/in/christopher-villamarin)
+**Email:** christopher.villamarin@protonmail.com · **Portfolio:** [xeland314.github.io](https://xeland314.github.io) · **LinkedIn:** [christopher-villamarin](https://linkedin.com/in/christopher-villamarin)
