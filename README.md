@@ -20,7 +20,7 @@ English C1 ([EF SET](https://cert.efset.org/Y3rZtp?cid=em100a)) · Open to remot
 
 | Area | Tools |
 |---|---|
-| Languages | <img src="https://skillicons.dev/icons?i=py,go,ts,js,php,c,rust,zig,dart,java&theme=light" height="36" alt="Python, Go, TypeScript, JavaScript, PHP, C, Rust, Zig, Dart, Java"/> |
+| Languages | <img src="https://skillicons.dev/icons?i=py,go,ts,js,php,c,rust,zig,dart,flutter,java&theme=light" height="36" alt="Python, Go, TypeScript, JavaScript, PHP, C, Rust, Zig, Dart, Flutter, Java"/> |
 | Data | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=light" height="36" alt="PostgreSQL, MySQL, SQLite, Redis"/> |
 | Deploy | <img src="https://skillicons.dev/icons?i=linux,debian,docker,nginx,githubactions,cloudflare,vercel,firebase&theme=light" height="36" alt="Linux, Debian, Docker, Nginx, GitHub Actions, Cloudflare, Vercel, Firebase"/> |
 | Tools | <img src="https://skillicons.dev/icons?i=bash,powershell,git&theme=light" height="36" alt="Bash, PowerShell, Git"/> |
