@@ -7,47 +7,38 @@ English C1 ([EF SET](https://cert.efset.org/Y3rZtp?cid=em100a)) · Open to remot
 
 </div>
 
-## What I do
+## Hi, I'm Christopher
 
-* **Automation & operations:** backups, disk/service monitoring, alerts, repeatable deployments.
-* **Document processing & applied AI:** OCR pipelines with local models (Tesseract, RapidOCR, Pix2Text), human review, and measured speed/quality trade-offs; LLMs only where they pay off.
-* **Scraping & data extraction:** portal automation, downloads and data normalization.
-* **APIs & services:** Go/Python backends with auth, queues and encrypted storage.
-* **Desktop & pixel-art tools:** desktop apps, themes and visual utilities.
-* **Analytics & reporting:** dashboards, metrics and Excel/PDF exports.
+I build backend systems and automate the repetitive work around them. I like software that is lightweight, works offline and leaves the data with the people who use it.
 
-## Stack
+That comes from my old PCs: it was Linux or selling them for scrap. I've used it since 2021, and today I work in IT support and software development at ICON, in Quito.
 
-| Area | Tools |
-|---|---|
-| Languages | <img src="https://skillicons.dev/icons?i=py,go,ts,js,php,c,rust,zig,dart,flutter,java&theme=light" height="36" alt="Python, Go, TypeScript, JavaScript, PHP, C, Rust, Zig, Dart, Flutter, Java"/> |
-| Data | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=light" height="36" alt="PostgreSQL, MySQL, SQLite, Redis"/> |
-| Deploy | <img src="https://skillicons.dev/icons?i=linux,debian,docker,nginx,githubactions,cloudflare,vercel,firebase&theme=light" height="36" alt="Linux, Debian, Docker, Nginx, GitHub Actions, Cloudflare, Vercel, Firebase"/> |
-| Tools | <img src="https://skillicons.dev/icons?i=bash,powershell,git&theme=light" height="36" alt="Bash, PowerShell, Git"/> |
+**How I work**
 
-## Featured
+- **Measure first.** I made Chat Analyzer about twice as fast by fixing one slow search, not by changing languages.
+- **Keep it simple.** One binary and SQLite, when that is enough.
+- **Say what doesn't work.** The Catsplash and Chat Analyzer pages include my mistakes and their limits.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**pixel-desk**](https://github.com/xeland314/pixel-desk) · [page](https://xeland314.github.io/en/projects/pixel-desk/) | My Linux desktop as a 2.5D pixel-art room: kanban, monitor, calendar, server rack. | <img src="https://skillicons.dev/icons?i=go,js,linux&theme=light" height="28" alt="Go, JavaScript, Linux"/> |
-| [**inventario**](https://github.com/xeland314/inventario) · [page](https://xeland314.github.io/en/projects/inventario/) | Multi-site inventory with encrypted storage and QR scanning. | <img src="https://skillicons.dev/icons?i=go,ts,sqlite,postgres&theme=light" height="28" alt="Go, TypeScript, SQLite, PostgreSQL"/> |
-| [**WindowsDiagnosis**](https://github.com/xeland314/WindowsDiagnosis) · [page](https://xeland314.github.io/en/projects/windows-diagnosis/) | PowerShell scripts for support, persistence hunting and LOPDP audits, with HTML reports. | <img src="https://skillicons.dev/icons?i=powershell,windows&theme=light" height="28" alt="PowerShell, Windows"/> |
-| [**slides.c**](https://github.com/xeland314/slides.c) · [page](https://xeland314.github.io/es/projects/slides-c/) | Markdown slide presenter in C with themes and image export. | <img src="https://skillicons.dev/icons?i=c,linux&theme=light" height="28" alt="C, Linux"/> |
+## Selected work
 
-## More projects
+<div align="center">
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Catsplash**](https://github.com/xeland314/catsplash) | Captive portal with iptables. | <img src="https://skillicons.dev/icons?i=go,sqlite,linux&theme=light" height="28" alt="Go, SQLite, Linux"/> |
-| [**Geocoding API**](https://github.com/xeland314/geocoding_api) | Multi-provider reverse geocoding with caching. | <img src="https://skillicons.dev/icons?i=py,redis,sqlite&theme=light" height="28" alt="Python, Redis, SQLite"/> |
-| [**URL Shortener**](https://github.com/xeland314/urlshortener) | Shortener with passwords and background jobs. | <img src="https://skillicons.dev/icons?i=py,redis&theme=light" height="28" alt="Python, Redis"/> |
-| [**Barcode scanner**](https://github.com/xeland314/escaner_codigo_barras) | Real-time USB barcode scanner testbed. | <img src="https://skillicons.dev/icons?i=py&theme=light" height="28" alt="Python"/> |
-| [**cover-creator-cli**](https://github.com/xeland314/cover-creator-cli) | Renders covers and carousels from React. | <img src="https://skillicons.dev/icons?i=js&theme=light" height="28" alt="JavaScript"/> |
-| [**Chat Analyzer**](https://xeland314.github.io/chat_analyzer_ui/) | WhatsApp chat statistics. | <img src="https://skillicons.dev/icons?i=dart,rust&theme=light" height="28" alt="Dart, Rust"/> |
-| [**Simplex Solver**](https://github.com/xeland314/simplex) | Linear programming with its own DSL. | <img src="https://skillicons.dev/icons?i=py&theme=light" height="28" alt="Python"/> |
-| [**zigfetch**](https://github.com/xeland314/zigfetch) | System info fetch for the terminal and WASM. | <img src="https://skillicons.dev/icons?i=zig&theme=light" height="28" alt="Zig"/> |
+<a href="https://xeland314.github.io/en/projects/catsplash/"><img src="https://xeland314.github.io/api/readme/catsplash.svg" width="49%" alt="Catsplash: Wi-Fi captive portal for Linux, tested with 100 simulated clients. Go, SQLite, iptables"/></a>
+<a href="https://xeland314.github.io/en/projects/chat-analyzer/"><img src="https://xeland314.github.io/api/readme/chat-analyzer.svg" width="49%" alt="Chat Analyzer: WhatsApp chat statistics, computed on your own device. Flutter, Dart"/></a>
+<a href="https://xeland314.github.io/en/projects/windows-diagnosis/"><img src="https://xeland314.github.io/api/readme/windows-diagnosis.svg" width="49%" alt="WindowsDiagnosis: PC diagnostics and security reports, with nothing to install. PowerShell"/></a>
+<a href="https://xeland314.github.io/en/projects/pixel-desk/"><img src="https://xeland314.github.io/api/readme/pixel-desk.svg" width="49%" alt="pixel-desk: my Linux desktop as a pixel-art room, cat included. Go, three.js"/></a>
 
-More in the [portfolio](https://xeland314.github.io/en/projects/) · Latest post: [Anatomy of a DMARC record](https://xeland314.github.io/en/posts/dmarc-record-anatomy/)
+</div>
+
+[All projects](https://xeland314.github.io/en/projects/) · [Visual guides](https://xeland314.github.io/en/posts/)
+
+## Tools I use most
+
+<div align="center">
+
+<img src="https://xeland314.github.io/api/readme/stack.svg" width="100%" alt="Main: Python, Go, Linux, PostgreSQL, SQLite, Docker. Also: TypeScript, Astro, React, PHP, Dart, PowerShell"/>
+
+</div>
 
 <div align="center">
 
@@ -56,6 +47,6 @@ More in the [portfolio](https://xeland314.github.io/en/projects/) · Latest post
 
 </div>
 
----
+## Say hi
 
-**Email:** christopher.villamarin@protonmail.com · **Portfolio:** [xeland314.github.io](https://xeland314.github.io) · **LinkedIn:** [christopher-villamarin](https://linkedin.com/in/christopher-villamarin)
+If you like Linux, backend or cats, write to me: [LinkedIn](https://linkedin.com/in/christopher-villamarin) · [Email](mailto:christopher.villamarin@protonmail.com) · [Portfolio](https://xeland314.github.io)
