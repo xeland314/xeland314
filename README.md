@@ -36,7 +36,7 @@ That comes from my old PCs: it was Linux or selling them for scrap. I've used it
 
 <div align="center">
 
-<a href="https://xeland314.github.io/es/blogs/flashear-rom-zte-blade-a3-lite/"><img src="https://xeland314.github.io/api/readme/zte-rom.svg" width="32.5%" alt="My cat on a phone: extracting and flashing a ZTE ROM from Linux to change its boot logo (in Spanish)"/></a>
+<a href="https://xeland314.github.io/en/blogs/flashing-zte-blade-a3-lite-rom/"><img src="https://xeland314.github.io/api/readme/zte-rom.svg" width="32.5%" alt="My cat on a phone: extracting and flashing a ZTE ROM from Linux to change its boot logo"/></a>
 <a href="https://xeland314.github.io/en/posts/linux-permissions/"><img src="https://xeland314.github.io/api/readme/linux-permissions.svg" width="32.5%" alt="Linux permissions: what chmod 755 means, bit by bit"/></a>
 <a href="https://xeland314.github.io/en/posts/dmarc-record-anatomy/"><img src="https://xeland314.github.io/api/readme/dmarc.svg" width="32.5%" alt="DMARC record: how a domain says what to do with fake email"/></a>
 
